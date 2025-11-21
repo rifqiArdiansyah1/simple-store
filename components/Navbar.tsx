@@ -21,7 +21,7 @@ export default function Navbar() {
           <Link href="/" className="hover:text-indigo-600 transition-colors">
             Home
           </Link>
-          <Link href="/products" className="hover:text-indigo-600 transition-colors">
+          <Link href="#products" className="hover:text-indigo-600 transition-colors">
             Products
           </Link>
           <Link href="/about" className="hover:text-indigo-600 transition-colors">
@@ -30,11 +30,15 @@ export default function Navbar() {
           <Link href="/contact" className="hover:text-indigo-600 transition-colors">
             Contact
           </Link>
-          <Button variant="outline" size="icon">
-            <ShoppingCart className="h-5 w-5" />
-          </Button>
+          <Link href="/cart" className="hover:text-indigo-600 transition-colors">
+            <Button>
+              <ShoppingCart className="h-5 w-5" />
+            </Button>
+          </Link>
+          {/* <Button variant="outline" size="icon">
+            
+          </Button> */}
         </div>
-
         {/* Mobile Menu Button */}
         <button
           onClick={() => setIsOpen(!isOpen)}

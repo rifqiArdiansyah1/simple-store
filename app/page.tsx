@@ -45,7 +45,7 @@ export default function Home() {
       <section className="px-6 py-16 max-w-6xl mx-auto">
         <h2 className="text-3xl font-semibold text-center mb-10">Featured Products</h2>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8" id="products">
           {products.map((product) => (
             <div
               key={product.id}
